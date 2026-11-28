@@ -54,7 +54,7 @@ spec:
       containers:
         - name: immich-tailscale
           image: tailscale/tailscale:stable
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
           securityContext:
             capabilities:
               add: ["NET_ADMIN"]

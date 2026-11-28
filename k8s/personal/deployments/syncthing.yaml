@@ -42,7 +42,7 @@ spec:
       containers:
         - name: syncthing
           image: syncthing/syncthing:edge
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
 
           ports:
             - name: gui

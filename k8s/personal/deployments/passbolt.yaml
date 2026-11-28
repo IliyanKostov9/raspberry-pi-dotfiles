@@ -85,8 +85,8 @@ spec:
 
       containers:
         - name: passbolt-app
-          image: passbolt/passbolt:5.18.0-2-ce
-          imagePullPolicy: IfNotPresent
+          image: passbolt/passbolt:latest
+          imagePullPolicy: Always
           command: ["/usr/bin/wait-for.sh"]
           args:
             [
